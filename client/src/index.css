@@ -509,28 +509,52 @@ button {
   .conversation {
     display: none;
   }
-  .conversation.mobile-open {
+  /* .conversation.mobile-open {
     display: flex;
     position:fixed;
     inset: 0;
     z-index: 2;
-  }
+  } */
+
+.conversation.mobile-open {
+  display: flex;
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  min-height: 0;
+  z-index: 2;
+}
+
+.conversation-header {
+  flex: 0 0 82px;
+}
+
+.messages-area {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.message-composer {
+  flex-shrink: 0;
+}
+  
   .mobile-open .back-button {
     display: grid;
   }
-  .conversation-header {
+  /* .conversation-header {
     padding: 0 13px;
-  }
-  .messages-area {
+  } */
+  /* .messages-area {
     padding: 20px 13px;
-  }
+  } */
   .message-bubble {
     max-width: 85%;
   }
-  .message-composer {
+  /* .message-composer {
     padding: 12px;
     min-height: 70px;
-  }
+  } */
   .sidebar-top {
     height: 72px;
   }
